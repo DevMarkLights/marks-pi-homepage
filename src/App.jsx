@@ -8,6 +8,7 @@ import linkedin_logo from './assets/InBug-White.png'
 import aiInterviewCoachLogo from './assets/meeting.svg'
 import aiReseacherLogo from './assets/ai_researcher_lettermark_v4.svg'
 import utilitiesLogo from './assets/utilities-terminal.svg'
+import assitantLogo from "./assets/assistant.png"
 import down from './assets/down.svg'
 import up from './assets/up.svg'
 import './App.css'
@@ -100,6 +101,17 @@ function App() {
               <div>
                 <p>AI Interview Coach?</p>
                 <a href="https://marks-pi.com/ai-interview-coach/" target="_self">
+                  Yes? Then Click Me!
+                </a>
+              </div>
+            </div>
+            <div className='container' style={{width:'200px'}}>
+              <div>
+                <img className='lights_logo' src={assitantLogo}/>
+              </div>
+              <div>
+                <p>AI Assistant?</p>
+                <a href="https://marks-pi.com/Assistant/" target="_self">
                   Yes? Then Click Me!
                 </a>
               </div>
